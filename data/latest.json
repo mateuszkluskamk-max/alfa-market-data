@@ -1,42 +1,42 @@
 {
   "schema_version": 1,
-  "snapshot_utc": "2026-12-08T00:18:01Z",
+  "snapshot_utc": "2026-12-08T01:44:26Z",
   "market": "Binance spot / USDT (not Revolut X)",
   "data_type": "scheduled REST snapshot, not a continuous live stream",
   "symbols": {
     "BTCUSDT": {
-      "last_price_usdt": 47422.76,
+      "last_price_usdt": 46946.82,
       "intervals": {
         "1h": {
           "last_closed": {
-            "open_time_utc": "2026-12-07T23:00:00Z",
-            "close_time_utc": "2026-12-07T23:59:59Z",
-            "open": 47696.32,
-            "high": 48080.84,
-            "low": 47402.98,
-            "close": 47428.06,
-            "volume_base": 1285.89121,
-            "volume_quote_usdt": 61419546.5894494,
-            "trades": 263862,
-            "closed": true,
-            "change_pct": -0.562,
-            "volume_ratio_median20": 0.6,
-            "open_candle_volume_pace_ratio": null
-          },
-          "in_progress": {
             "open_time_utc": "2026-12-08T00:00:00Z",
             "close_time_utc": "2026-12-08T00:59:59Z",
             "open": 47427.88,
             "high": 47578.43,
-            "low": 47392.13,
-            "close": 47422.76,
-            "volume_base": 482.10729,
-            "volume_quote_usdt": 22895376.6181786,
-            "trades": 89633,
+            "low": 46816.79,
+            "close": 46956.55,
+            "volume_base": 1723.60149,
+            "volume_quote_usdt": 81334527.8198373,
+            "trades": 330962,
+            "closed": true,
+            "change_pct": -0.994,
+            "volume_ratio_median20": 0.795,
+            "open_candle_volume_pace_ratio": null
+          },
+          "in_progress": {
+            "open_time_utc": "2026-12-08T01:00:00Z",
+            "close_time_utc": "2026-12-08T01:59:59Z",
+            "open": 46956.55,
+            "high": 47086.72,
+            "low": 46755.68,
+            "close": 46946.82,
+            "volume_base": 1217.33255,
+            "volume_quote_usdt": 57098912.8784495,
+            "trades": 194182,
             "closed": false,
-            "change_pct": -0.011,
-            "volume_ratio_median20": 0.224,
-            "open_candle_volume_pace_ratio": 0.744
+            "change_pct": -0.021,
+            "volume_ratio_median20": 0.558,
+            "open_candle_volume_pace_ratio": 0.753
           }
         },
         "4h": {
@@ -60,15 +60,15 @@
             "close_time_utc": "2026-12-08T03:59:59Z",
             "open": 47427.88,
             "high": 47578.43,
-            "low": 47392.13,
-            "close": 47427.08,
-            "volume_base": 482.11334,
-            "volume_quote_usdt": 22895663.5291216,
-            "trades": 89655,
+            "low": 46755.68,
+            "close": 46945.01,
+            "volume_base": 2940.97624,
+            "volume_quote_usdt": 138435421.8439364,
+            "trades": 525175,
             "closed": false,
-            "change_pct": -0.002,
-            "volume_ratio_median20": 0.051,
-            "open_candle_volume_pace_ratio": 0.684
+            "change_pct": -1.018,
+            "volume_ratio_median20": 0.311,
+            "open_candle_volume_pace_ratio": 0.715
           }
         },
         "1d": {
@@ -92,52 +92,52 @@
             "close_time_utc": "2026-12-08T23:59:59Z",
             "open": 47427.88,
             "high": 47578.43,
-            "low": 47392.13,
-            "close": 47427.08,
-            "volume_base": 482.11334,
-            "volume_quote_usdt": 22895663.5291216,
-            "trades": 89655,
+            "low": 46755.68,
+            "close": 46945.01,
+            "volume_base": 2940.97624,
+            "volume_quote_usdt": 138435421.8439364,
+            "trades": 525175,
             "closed": false,
-            "change_pct": -0.002,
-            "volume_ratio_median20": 0.017,
-            "open_candle_volume_pace_ratio": 1.319
+            "change_pct": -1.018,
+            "volume_ratio_median20": 0.1,
+            "open_candle_volume_pace_ratio": 1.379
           }
         }
       }
     },
     "ETHUSDT": {
-      "last_price_usdt": 1443.66,
+      "last_price_usdt": 1432.56,
       "intervals": {
         "1h": {
           "last_closed": {
-            "open_time_utc": "2026-12-07T23:00:00Z",
-            "close_time_utc": "2026-12-07T23:59:59Z",
-            "open": 1453.55,
-            "high": 1463.22,
-            "low": 1442.66,
-            "close": 1442.96,
-            "volume_base": 26300.6727,
-            "volume_quote_usdt": 38225523.548951,
-            "trades": 44176,
-            "closed": true,
-            "change_pct": -0.729,
-            "volume_ratio_median20": 1.105,
-            "open_candle_volume_pace_ratio": null
-          },
-          "in_progress": {
             "open_time_utc": "2026-12-08T00:00:00Z",
             "close_time_utc": "2026-12-08T00:59:59Z",
             "open": 1442.95,
             "high": 1446.93,
-            "low": 1439.6,
-            "close": 1443.7,
-            "volume_base": 3626.6315,
-            "volume_quote_usdt": 5235288.592449,
-            "trades": 16728,
+            "low": 1429.47,
+            "close": 1434.8,
+            "volume_base": 16069.281,
+            "volume_quote_usdt": 23110528.481047,
+            "trades": 86946,
+            "closed": true,
+            "change_pct": -0.565,
+            "volume_ratio_median20": 0.652,
+            "open_candle_volume_pace_ratio": null
+          },
+          "in_progress": {
+            "open_time_utc": "2026-12-08T01:00:00Z",
+            "close_time_utc": "2026-12-08T01:59:59Z",
+            "open": 1434.79,
+            "high": 1439.29,
+            "low": 1428.0,
+            "close": 1432.56,
+            "volume_base": 10376.4301,
+            "volume_quote_usdt": 14872778.898811,
+            "trades": 67476,
             "closed": false,
-            "change_pct": 0.052,
-            "volume_ratio_median20": 0.148,
-            "open_candle_volume_pace_ratio": 0.49
+            "change_pct": -0.155,
+            "volume_ratio_median20": 0.42,
+            "open_candle_volume_pace_ratio": 0.566
           }
         },
         "4h": {
@@ -161,15 +161,15 @@
             "close_time_utc": "2026-12-08T03:59:59Z",
             "open": 1442.95,
             "high": 1446.93,
-            "low": 1439.6,
-            "close": 1443.93,
-            "volume_base": 3626.7366,
-            "volume_quote_usdt": 5235440.337028,
-            "trades": 16739,
+            "low": 1428.0,
+            "close": 1432.73,
+            "volume_base": 26446.0106,
+            "volume_quote_usdt": 37983736.435776,
+            "trades": 154436,
             "closed": false,
-            "change_pct": 0.068,
-            "volume_ratio_median20": 0.031,
-            "open_candle_volume_pace_ratio": 0.406
+            "change_pct": -0.708,
+            "volume_ratio_median20": 0.222,
+            "open_candle_volume_pace_ratio": 0.509
           }
         },
         "1d": {
@@ -193,52 +193,52 @@
             "close_time_utc": "2026-12-08T23:59:59Z",
             "open": 1442.95,
             "high": 1446.93,
-            "low": 1439.6,
-            "close": 1444.07,
-            "volume_base": 3626.8251,
-            "volume_quote_usdt": 5235568.135754,
-            "trades": 16746,
+            "low": 1428.0,
+            "close": 1432.73,
+            "volume_base": 26446.0106,
+            "volume_quote_usdt": 37983736.435776,
+            "trades": 154436,
             "closed": false,
-            "change_pct": 0.078,
-            "volume_ratio_median20": 0.008,
-            "open_candle_volume_pace_ratio": 0.645
+            "change_pct": -0.708,
+            "volume_ratio_median20": 0.059,
+            "open_candle_volume_pace_ratio": 0.81
           }
         }
       }
     },
     "SOLUSDT": {
-      "last_price_usdt": 59.26,
+      "last_price_usdt": 59.27,
       "intervals": {
         "1h": {
           "last_closed": {
-            "open_time_utc": "2026-12-07T23:00:00Z",
-            "close_time_utc": "2026-12-07T23:59:59Z",
-            "open": 59.22,
-            "high": 59.74,
-            "low": 58.94,
-            "close": 59.15,
-            "volume_base": 175909.07,
-            "volume_quote_usdt": 10445026.23259,
-            "trades": 20346,
-            "closed": true,
-            "change_pct": -0.118,
-            "volume_ratio_median20": 0.871,
-            "open_candle_volume_pace_ratio": null
-          },
-          "in_progress": {
             "open_time_utc": "2026-12-08T00:00:00Z",
             "close_time_utc": "2026-12-08T00:59:59Z",
             "open": 59.14,
             "high": 59.33,
-            "low": 58.98,
-            "close": 59.26,
-            "volume_base": 25536.449,
-            "volume_quote_usdt": 1510006.06497,
-            "trades": 6642,
+            "low": 58.87,
+            "close": 58.98,
+            "volume_base": 111303.266,
+            "volume_quote_usdt": 6581454.91312,
+            "trades": 22704,
+            "closed": true,
+            "change_pct": -0.271,
+            "volume_ratio_median20": 0.549,
+            "open_candle_volume_pace_ratio": null
+          },
+          "in_progress": {
+            "open_time_utc": "2026-12-08T01:00:00Z",
+            "close_time_utc": "2026-12-08T01:59:59Z",
+            "open": 58.98,
+            "high": 59.32,
+            "low": 58.68,
+            "close": 59.27,
+            "volume_base": 92549.586,
+            "volume_quote_usdt": 5460787.5528,
+            "trades": 16451,
             "closed": false,
-            "change_pct": 0.203,
-            "volume_ratio_median20": 0.126,
-            "open_candle_volume_pace_ratio": 0.417
+            "change_pct": 0.492,
+            "volume_ratio_median20": 0.455,
+            "open_candle_volume_pace_ratio": 0.613
           }
         },
         "4h": {
@@ -262,15 +262,15 @@
             "close_time_utc": "2026-12-08T03:59:59Z",
             "open": 59.14,
             "high": 59.33,
-            "low": 58.98,
-            "close": 59.26,
-            "volume_base": 25753.106,
-            "volume_quote_usdt": 1522845.15879,
-            "trades": 6664,
+            "low": 58.68,
+            "close": 59.27,
+            "volume_base": 203852.852,
+            "volume_quote_usdt": 12042242.46592,
+            "trades": 39155,
             "closed": false,
-            "change_pct": 0.203,
-            "volume_ratio_median20": 0.025,
-            "open_candle_volume_pace_ratio": 0.333
+            "change_pct": 0.22,
+            "volume_ratio_median20": 0.199,
+            "open_candle_volume_pace_ratio": 0.457
           }
         },
         "1d": {
@@ -294,15 +294,15 @@
             "close_time_utc": "2026-12-08T23:59:59Z",
             "open": 59.14,
             "high": 59.33,
-            "low": 58.98,
-            "close": 59.26,
-            "volume_base": 25753.106,
-            "volume_quote_usdt": 1522845.15879,
-            "trades": 6664,
+            "low": 58.68,
+            "close": 59.28,
+            "volume_base": 203901.108,
+            "volume_quote_usdt": 12045102.82075,
+            "trades": 39174,
             "closed": false,
-            "change_pct": 0.203,
-            "volume_ratio_median20": 0.008,
-            "open_candle_volume_pace_ratio": 0.671
+            "change_pct": 0.237,
+            "volume_ratio_median20": 0.067,
+            "open_candle_volume_pace_ratio": 0.921
           }
         }
       }
